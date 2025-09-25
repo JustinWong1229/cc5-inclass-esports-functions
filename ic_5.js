@@ -55,4 +55,5 @@ const cart = [
 function lineItemTotal(cartItem) {
     
 }
-    
+console.log(products)
+;
